@@ -1,0 +1,30 @@
+name: Render Oraurus-Yann
+on:
+  workflow_dispatch:
+  push:
+    paths: ["cerita.json", "audio.mp3.b64", ".github/workflows/render.yml"]
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install playwright numpy pillow
+          python -m playwright install --with-deps chromium
+      - name: Render with original Oraurus-Yann engine
+        run: python3 .github/skills/oraurus-yann/scripts/render.py cerita.json render-mentah.mp4 --jobs 4
+      - name: Merge prepared voice audio (no subtitles)
+        run: |
+          base64 -d audio.mp3.b64 > audio.mp3
+          ffmpeg -y -i render-mentah.mp4 -i audio.mp3 -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 160k -shortest -movflags +faststart gua-nggak-kalah-oraurus-asli.mp4
+          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 gua-nggak-kalah-oraurus-asli.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-oraurus-yann
+          path: gua-nggak-kalah-oraurus-asli.mp4
+          retention-days: 14
