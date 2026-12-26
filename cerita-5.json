@@ -1,0 +1,38 @@
+{
+ "judul": "Gua Nggak Kalah, Lu Aja yang Penakut!",
+ "fps": 24,
+ "sinematik": false,
+ "fade_out": 0.4,
+ "karakter": {
+  "Tokoh": {
+   "preset": "GALIH",
+   "wajah": "JOKO",
+   "rambut": "jabrik",
+   "baju": "#1f96a5",
+   "celana": "#2a304e"
+  }
+ },
+ "adegan": [
+  {
+   "durasi": 9.0,
+   "lokasi": "studio",
+   "waktu": "malam",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "depan",
+    "dorong": "keluar",
+    "fokus": "Tokoh"
+   },
+   "aktor": [
+    {
+     "nama": "Tokoh",
+     "x": 0,
+     "aksi": "diam",
+     "barang": "hp",
+     "emosi": "kaget",
+     "lihat": 0
+    }
+   ]
+  }
+ ]
+}
