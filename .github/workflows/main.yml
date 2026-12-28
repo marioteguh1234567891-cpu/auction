@@ -2,7 +2,7 @@ name: Render Oraurus-Yann
 on:
   workflow_dispatch:
   push:
-    paths: ["cerita-1.json", "cerita-2.json", "cerita-3.json", "cerita-4.json", "cerita-5.json", "cerita-6.json", "audio.mp3.b64", ".github/workflows/render.yml"]
+    paths: ["cerita-1.json", "cerita-2.json", "cerita-3.json", "cerita-4.json", "cerita-5.json", "cerita-6.json", "audio.mp3.b64"]
 jobs:
   render-bagian:
     runs-on: ubuntu-latest
@@ -37,16 +37,17 @@ jobs:
         with:
           pattern: bagian-*
           merge-multiple: true
-      - name: Gabungkan semua bagian dan audio suara (tanpa subtitle)
+      - name: Gabungkan semua bagian dan pasang audio asli utuh
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           printf "file 'bagian-1.mp4'\nfile 'bagian-2.mp4'\nfile 'bagian-3.mp4'\nfile 'bagian-4.mp4'\nfile 'bagian-5.mp4'\nfile 'bagian-6.mp4'\n" > daftar.txt
           ffmpeg -y -f concat -safe 0 -i daftar.txt -c:v libx264 -crf 15 -pix_fmt yuv420p -an gabungan.mp4
           base64 -d audio.mp3.b64 > audio.mp3
-          ffmpeg -y -i gabungan.mp4 -i audio.mp3 -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 160k -shortest -movflags +faststart gua-nggak-kalah-oraurus-asli.mp4
-          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 gua-nggak-kalah-oraurus-asli.mp4
+          ffmpeg -y -i gabungan.mp4 -i audio.mp3 -map 0:v:0 -map 1:a:0 -c:v copy -c:a copy -movflags +faststart bunga-di-laci-ep1.mp4
+          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 bunga-di-laci-ep1.mp4
+          ffprobe -v error -show_entries stream=codec_type,codec_name,width,height -of default=noprint_wrappers=1 bunga-di-laci-ep1.mp4
       - uses: actions/upload-artifact@v4
         with:
-          name: video-oraurus-yann
-          path: gua-nggak-kalah-oraurus-asli.mp4
+          name: video-bunga-di-laci
+          path: bunga-di-laci-ep1.mp4
           retention-days: 14
