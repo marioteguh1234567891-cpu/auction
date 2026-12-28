@@ -6,30 +6,65 @@
  "karakter": {
   "Galih": {
    "preset": "GALIH",
-   "wajah": "BUDI",
-   "rambut": "acak",
+   "rambut": "belah_tengah",
    "warna_rambut": "#2b211c",
-   "seragam": "sma"
+   "kulit": "#f2c9a4",
+   "seragam": "sma",
+   "wajah": {
+    "mata": "besar",
+    "alis": "normal",
+    "hidung": "mancung",
+    "mulut": "kecil",
+    "iris": "#3a2415"
+   }
   },
   "Nabila": {
    "preset": "NABILA",
-   "wajah": "RINI",
    "rambut": "hijab",
-   "seragam": "sma"
+   "kulit": "#f6d2b3",
+   "seragam": "sma",
+   "wajah": {
+    "mata": "besar",
+    "alis": "tipis",
+    "hidung": "kecil",
+    "mulut": "kecil",
+    "iris": "#3a2415",
+    "ciri": [
+     "pipi_merah"
+    ]
+   }
   },
   "Maya": {
    "preset": "MAYA",
-   "wajah": "YUNA",
    "rambut": "ponytail",
    "warna_rambut": "#4a2c1a",
-   "seragam": "sma"
+   "kulit": "#f6d2b3",
+   "seragam": "sma",
+   "wajah": {
+    "mata": "besar",
+    "alis": "tipis",
+    "hidung": "kecil",
+    "mulut": "kecil",
+    "iris": "#3a2415",
+    "ciri": [
+     "pipi_merah",
+     "lesung"
+    ]
+   }
   },
   "Dimas": {
    "preset": "DIMAS",
-   "wajah": "REZA",
    "rambut": "undercut",
    "warna_rambut": "#1a1a1a",
-   "seragam": "sma"
+   "kulit": "#eebd94",
+   "seragam": "sma",
+   "wajah": {
+    "mata": "besar",
+    "alis": "naik",
+    "hidung": "normal",
+    "mulut": "lebar",
+    "iris": "#3a2415"
+   }
   }
  },
  "adegan": [
@@ -41,11 +76,12 @@
    "kamera": {
     "tipe": "depan",
     "dorong": "tetap",
+    "fokus": "semua",
     "jarak": 9,
-    "tebar": 2.5,
     "fov": 42,
     "tinggi": 2.5,
-    "sasaran": 1.5
+    "sasaran": 1.5,
+    "tebar": 2.5
    },
    "aktor": [
     {
@@ -61,7 +97,7 @@
      "x": 0.0,
      "z": 0.0,
      "aksi": "duduk",
-     "kegiatan": "dengar",
+     "kegiatan": "menulis",
      "emosi": "netral"
     },
     {
@@ -78,35 +114,50 @@
      "x": 0.0,
      "z": -2.2,
      "aksi": "duduk",
-     "kegiatan": "ngobrol",
-     "emosi": "senang",
-     "lihat": -1
+     "kegiatan": "dengar",
+     "emosi": "senang"
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
      "selesai": 4.4,
-     "nama": "Narator",
-     "teks": "Belum sampai bel masuk, berita itu sudah sampai ke meja belakang."
+     "teks": "Belum sampai bel masuk, berita itu sudah sampai ke meja belakang.",
+     "nama": "Narator"
     }
    ]
   },
   {
-   "durasi": 6.56,
+   "durasi": 3.44,
    "lokasi": "kelas",
    "waktu": "pagi",
    "cuaca": "cerah",
    "kamera": {
-    "tipe": "samping_depan",
+    "tipe": "depan",
     "dorong": "masuk",
     "fokus": "Maya",
     "jarak": 6,
-    "fov": 34,
-    "tinggi": 1.8,
-    "sasaran": 1.2
+    "fov": 32,
+    "tinggi": 1.7,
+    "sasaran": 1.3
    },
    "aktor": [
+    {
+     "nama": "Nabila",
+     "x": -2.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "menulis",
+     "emosi": "netral"
+    },
+    {
+     "nama": "Galih",
+     "x": 0.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "menulis",
+     "emosi": "netral"
+    },
     {
      "nama": "Maya",
      "x": -2.0,
@@ -115,6 +166,63 @@
      "kegiatan": "ngobrol",
      "emosi": "senang",
      "lihat": 1
+    },
+    {
+     "nama": "Dimas",
+     "x": 0.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "kaget"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 3.04,
+     "teks": "Dim, sumpah. Aku lihat sendiri.",
+     "nama": "Maya"
+    }
+   ]
+  },
+  {
+   "durasi": 3.12,
+   "lokasi": "kelas",
+   "waktu": "pagi",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "depan",
+    "dorong": "masuk",
+    "fokus": "Dimas",
+    "jarak": 6,
+    "fov": 32,
+    "tinggi": 1.7,
+    "sasaran": 1.3
+   },
+   "aktor": [
+    {
+     "nama": "Nabila",
+     "x": -2.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "menulis",
+     "emosi": "netral"
+    },
+    {
+     "nama": "Galih",
+     "x": 0.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "menulis",
+     "emosi": "netral"
+    },
+    {
+     "nama": "Maya",
+     "x": -2.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "senang"
     },
     {
      "nama": "Dimas",
@@ -124,28 +232,14 @@
      "kegiatan": "ngobrol",
      "emosi": "kaget",
      "lihat": -1
-    },
-    {
-     "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "netral"
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 3.04,
-     "nama": "Maya",
-     "teks": "Dim, sumpah. Aku lihat sendiri."
-    },
-    {
-     "mulai": 3.44,
-     "selesai": 6.16,
-     "nama": "Dimas",
-     "teks": "Buat siapa? Cepat, buat siapa?!"
+     "selesai": 2.72,
+     "teks": "Buat siapa? Cepat, buat siapa?!",
+     "nama": "Dimas"
     }
    ]
   }

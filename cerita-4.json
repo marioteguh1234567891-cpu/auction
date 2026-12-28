@@ -6,35 +6,70 @@
  "karakter": {
   "Galih": {
    "preset": "GALIH",
-   "wajah": "BUDI",
-   "rambut": "acak",
+   "rambut": "belah_tengah",
    "warna_rambut": "#2b211c",
-   "seragam": "sma"
+   "kulit": "#f2c9a4",
+   "seragam": "sma",
+   "wajah": {
+    "mata": "besar",
+    "alis": "normal",
+    "hidung": "mancung",
+    "mulut": "kecil",
+    "iris": "#3a2415"
+   }
   },
   "Nabila": {
    "preset": "NABILA",
-   "wajah": "RINI",
    "rambut": "hijab",
-   "seragam": "sma"
+   "kulit": "#f6d2b3",
+   "seragam": "sma",
+   "wajah": {
+    "mata": "besar",
+    "alis": "tipis",
+    "hidung": "kecil",
+    "mulut": "kecil",
+    "iris": "#3a2415",
+    "ciri": [
+     "pipi_merah"
+    ]
+   }
   },
   "Maya": {
    "preset": "MAYA",
-   "wajah": "YUNA",
    "rambut": "ponytail",
    "warna_rambut": "#4a2c1a",
-   "seragam": "sma"
+   "kulit": "#f6d2b3",
+   "seragam": "sma",
+   "wajah": {
+    "mata": "besar",
+    "alis": "tipis",
+    "hidung": "kecil",
+    "mulut": "kecil",
+    "iris": "#3a2415",
+    "ciri": [
+     "pipi_merah",
+     "lesung"
+    ]
+   }
   },
   "Dimas": {
    "preset": "DIMAS",
-   "wajah": "REZA",
    "rambut": "undercut",
    "warna_rambut": "#1a1a1a",
-   "seragam": "sma"
+   "kulit": "#eebd94",
+   "seragam": "sma",
+   "wajah": {
+    "mata": "besar",
+    "alis": "naik",
+    "hidung": "normal",
+    "mulut": "lebar",
+    "iris": "#3a2415"
+   }
   }
  },
  "adegan": [
   {
-   "durasi": 9.12,
+   "durasi": 4.0,
    "lokasi": "kelas",
    "waktu": "pagi",
    "cuaca": "cerah",
@@ -49,30 +84,62 @@
    },
    "aktor": [
     {
-     "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "angkat_tangan",
-     "emosi": "senang"
-    },
-    {
-     "nama": "Maya",
+     "nama": "Nabila",
      "x": -2.0,
-     "z": -2.2,
+     "z": 0.0,
      "aksi": "duduk",
-     "kegiatan": "ngobrol",
-     "emosi": "senang",
-     "lihat": 1
+     "kegiatan": "menulis",
+     "emosi": "netral"
     },
     {
      "nama": "Galih",
      "x": 0.0,
      "z": 0.0,
      "aksi": "duduk",
-     "kegiatan": "dengar",
+     "kegiatan": "menulis",
      "emosi": "netral"
     },
+    {
+     "nama": "Maya",
+     "x": -2.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "senang"
+    },
+    {
+     "nama": "Dimas",
+     "x": 0.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "angkat_tangan",
+     "emosi": "senang"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 3.6,
+     "teks": "Dimas langsung mengangkat diri menjadi detektif kelas.",
+     "nama": "Narator"
+    }
+   ]
+  },
+  {
+   "durasi": 5.12,
+   "lokasi": "kelas",
+   "waktu": "pagi",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "depan",
+    "dorong": "masuk",
+    "fokus": "Dimas",
+    "jarak": 6,
+    "fov": 32,
+    "tinggi": 1.7,
+    "sasaran": 1.3
+   },
+   "aktor": [
     {
      "nama": "Nabila",
      "x": -2.0,
@@ -80,20 +147,38 @@
      "aksi": "duduk",
      "kegiatan": "menulis",
      "emosi": "netral"
+    },
+    {
+     "nama": "Galih",
+     "x": 0.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "kaget"
+    },
+    {
+     "nama": "Maya",
+     "x": -2.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "senang"
+    },
+    {
+     "nama": "Dimas",
+     "x": 0.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "angkat_tangan",
+     "emosi": "senang"
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 3.6,
-     "nama": "Narator",
-     "teks": "Dimas langsung mengangkat diri menjadi detektif kelas."
-    },
-    {
-     "mulai": 4.0,
-     "selesai": 8.72,
-     "nama": "Dimas",
-     "teks": "Petunjuk pertama. Dari tadi, Galih lihat ke depan terus."
+     "selesai": 4.72,
+     "teks": "Petunjuk pertama. Dari tadi, Galih lihat ke depan terus.",
+     "nama": "Dimas"
     }
    ]
   },
@@ -103,15 +188,31 @@
    "waktu": "pagi",
    "cuaca": "cerah",
    "kamera": {
-    "tipe": "samping_depan",
+    "tipe": "depan",
     "dorong": "masuk",
     "fokus": "Maya",
     "jarak": 6,
-    "fov": 34,
-    "tinggi": 1.8,
-    "sasaran": 1.2
+    "fov": 32,
+    "tinggi": 1.7,
+    "sasaran": 1.3
    },
    "aktor": [
+    {
+     "nama": "Nabila",
+     "x": -2.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "kaget"
+    },
+    {
+     "nama": "Galih",
+     "x": 0.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "menulis",
+     "emosi": "netral"
+    },
     {
      "nama": "Maya",
      "x": -2.0,
@@ -126,25 +227,16 @@
      "x": 0.0,
      "z": -2.2,
      "aksi": "duduk",
-     "kegiatan": "ngobrol",
-     "emosi": "senang",
-     "lihat": -1
-    },
-    {
-     "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
      "kegiatan": "dengar",
-     "emosi": "kaget"
+     "emosi": "senang"
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
      "selesai": 2.4,
-     "nama": "Maya",
-     "teks": "Di depan kan... ada Nabila!"
+     "teks": "Di depan kan... ada Nabila!",
+     "nama": "Maya"
     }
    ]
   }
