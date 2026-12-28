@@ -1,35 +1,137 @@
 {
- "judul": "Gua Nggak Kalah, Lu Aja yang Penakut!",
- "fps": 24,
- "sinematik": false,
- "fade_out": 0.4,
+ "judul": "Bunga untuk Siapa? Episode 1: Bunga di Laci",
+ "fps": 30,
+ "sinematik": true,
+ "fade_out": 0.5,
  "karakter": {
-  "Tokoh": {
+  "Galih": {
    "preset": "GALIH",
-   "wajah": "JOKO",
-   "rambut": "jabrik",
-   "baju": "#1f96a5",
-   "celana": "#2a304e"
+   "wajah": "BUDI",
+   "rambut": "acak",
+   "warna_rambut": "#2b211c",
+   "seragam": "sma"
+  },
+  "Nabila": {
+   "preset": "NABILA",
+   "wajah": "RINI",
+   "rambut": "hijab",
+   "seragam": "sma"
+  },
+  "Maya": {
+   "preset": "MAYA",
+   "wajah": "YUNA",
+   "rambut": "ponytail",
+   "warna_rambut": "#4a2c1a",
+   "seragam": "sma"
+  },
+  "Dimas": {
+   "preset": "DIMAS",
+   "wajah": "REZA",
+   "rambut": "undercut",
+   "warna_rambut": "#1a1a1a",
+   "seragam": "sma"
   }
  },
  "adegan": [
   {
-   "durasi": 14.0,
-   "lokasi": "studio",
-   "waktu": "malam",
+   "durasi": 3.28,
+   "lokasi": "kota",
+   "waktu": "pagi",
    "cuaca": "cerah",
    "kamera": {
-    "tipe": "depan",
+    "tipe": "dekat",
     "dorong": "masuk",
-    "fokus": "Tokoh"
+    "fokus": "Galih"
    },
    "aktor": [
     {
-     "nama": "Tokoh",
+     "nama": "Galih",
      "x": 0,
-     "aksi": "diam",
-     "emosi": "senang",
-     "lihat": 0
+     "aksi": "jalan",
+     "barang": "bunga",
+     "warna_barang": "#e8527a",
+     "emosi": "netral",
+     "gaya": "santai"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 2.88,
+     "nama": "Galih",
+     "teks": "Aduh... jangan sampai ada yang lihat."
+    }
+   ]
+  },
+  {
+   "durasi": 7.92,
+   "lokasi": "kota",
+   "waktu": "pagi",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "samping_depan",
+    "dorong": "masuk",
+    "fokus": "semua"
+   },
+   "aktor": [
+    {
+     "nama": "Galih",
+     "x": -1.2,
+     "aksi": "jalan",
+     "barang": "bunga",
+     "warna_barang": "#e8527a",
+     "emosi": "kaget"
+    },
+    {
+     "nama": "Maya",
+     "x": 1.2,
+     "aksi": "jalan",
+     "emosi": "kaget",
+     "gaya": "riang"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 7.52,
+     "nama": "Narator",
+     "teks": "Sayangnya, ada satu orang yang melihat. Dan itu orang yang paling tidak bisa menyimpan rahasia."
+    }
+   ]
+  },
+  {
+   "durasi": 3.28,
+   "lokasi": "kota",
+   "waktu": "pagi",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "dekat",
+    "dorong": "masuk",
+    "fokus": "Maya"
+   },
+   "aktor": [
+    {
+     "nama": "Galih",
+     "x": -1.2,
+     "aksi": "jalan",
+     "barang": "bunga",
+     "warna_barang": "#e8527a",
+     "emosi": "kaget"
+    },
+    {
+     "nama": "Maya",
+     "x": 1.2,
+     "aksi": "jalan",
+     "emosi": "kaget",
+     "gaya": "riang"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 2.88,
+     "nama": "Maya",
+     "teks": "Galih?! Bawa BUNGA?!"
     }
    ]
   }

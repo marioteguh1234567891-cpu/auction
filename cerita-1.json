@@ -1,36 +1,157 @@
 {
- "judul": "Gua Nggak Kalah, Lu Aja yang Penakut!",
- "fps": 24,
- "sinematik": false,
- "fade_out": 0.4,
+ "judul": "Bunga untuk Siapa? Episode 1: Bunga di Laci",
+ "fps": 30,
+ "sinematik": true,
+ "fade_out": 0.5,
  "karakter": {
-  "Tokoh": {
+  "Galih": {
    "preset": "GALIH",
-   "wajah": "JOKO",
-   "rambut": "jabrik",
-   "baju": "#1f96a5",
-   "celana": "#2a304e"
+   "wajah": "BUDI",
+   "rambut": "acak",
+   "warna_rambut": "#2b211c",
+   "seragam": "sma"
+  },
+  "Nabila": {
+   "preset": "NABILA",
+   "wajah": "RINI",
+   "rambut": "hijab",
+   "seragam": "sma"
+  },
+  "Maya": {
+   "preset": "MAYA",
+   "wajah": "YUNA",
+   "rambut": "ponytail",
+   "warna_rambut": "#4a2c1a",
+   "seragam": "sma"
+  },
+  "Dimas": {
+   "preset": "DIMAS",
+   "wajah": "REZA",
+   "rambut": "undercut",
+   "warna_rambut": "#1a1a1a",
+   "seragam": "sma"
   }
  },
  "adegan": [
   {
-   "durasi": 12.6,
-   "lokasi": "studio",
-   "waktu": "malam",
+   "durasi": 3.0,
+   "lokasi": "kota",
+   "waktu": "pagi",
    "cuaca": "cerah",
    "kamera": {
     "tipe": "dekat",
     "dorong": "masuk",
-    "fokus": "Tokoh"
+    "fokus": "Galih"
    },
    "aktor": [
     {
-     "nama": "Tokoh",
+     "nama": "Galih",
      "x": 0,
-     "aksi": "diam",
-     "barang": "hp",
-     "emosi": "tawa",
-     "lihat": 0
+     "aksi": "jalan",
+     "barang": "bunga",
+     "warna_barang": "#e8527a",
+     "emosi": "netral",
+     "gaya": "santai"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.2,
+     "selesai": 2.8,
+     "teks": "Satu bunga. Satu kelas heboh."
+    }
+   ]
+  },
+  {
+   "durasi": 3.0,
+   "lokasi": "kelas",
+   "waktu": "pagi",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "depan",
+    "dorong": "masuk",
+    "fokus": "semua",
+    "jarak": 7,
+    "tebar": 2.5,
+    "fov": 38,
+    "tinggi": 2.0,
+    "sasaran": 1.4
+   },
+   "aktor": [
+    {
+     "nama": "Nabila",
+     "x": -2.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "senang"
+    },
+    {
+     "nama": "Galih",
+     "x": 0.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "kaget"
+    },
+    {
+     "nama": "Maya",
+     "x": -2.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "ngobrol",
+     "emosi": "kaget",
+     "lihat": 1
+    },
+    {
+     "nama": "Dimas",
+     "x": 0.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "angkat_tangan",
+     "emosi": "tawa"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.2,
+     "selesai": 1.5,
+     "teks": "BUNGA UNTUK SIAPA?"
+    },
+    {
+     "mulai": 1.6,
+     "selesai": 2.9,
+     "teks": "Episode 1: Bunga di Laci"
+    }
+   ]
+  },
+  {
+   "durasi": 10.24,
+   "lokasi": "kota",
+   "waktu": "pagi",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "depan",
+    "dorong": "masuk",
+    "fokus": "Galih"
+   },
+   "aktor": [
+    {
+     "nama": "Galih",
+     "x": 0,
+     "aksi": "jalan",
+     "barang": "bunga",
+     "warna_barang": "#e8527a",
+     "emosi": "netral",
+     "gaya": "santai"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 9.84,
+     "nama": "Narator",
+     "teks": "Pagi itu, Galih berjalan pelan sekali. Di tangannya ada sesuatu yang belum pernah ia bawa ke sekolah. Setangkai bunga."
     }
    ]
   }
