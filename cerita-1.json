@@ -2,7 +2,7 @@
  "judul": "Bunga untuk Siapa? Episode 1: Bunga di Laci",
  "fps": 30,
  "sinematik": true,
- "fade_out": 0.5,
+ "fade_out": 2.5,
  "karakter": {
   "Galih": {
    "preset": "GALIH",
@@ -69,7 +69,7 @@
  },
  "adegan": [
   {
-   "durasi": 1.0,
+   "durasi": 1.637,
    "lokasi": "kelas",
    "waktu": "pagi",
    "cuaca": "cerah",
@@ -119,13 +119,14 @@
    "dialog": [
     {
      "mulai": 0.05,
-     "selesai": 0.95,
-     "teks": "CUMA GARA-GARA SATU BUNGA..."
+     "selesai": 1.587,
+     "nama": "Narator",
+     "teks": "Cuma gara-gara satu bunga..."
     }
    ]
   },
   {
-   "durasi": 1.0,
+   "durasi": 1.637,
    "lokasi": "kelas",
    "waktu": "pagi",
    "cuaca": "cerah",
@@ -174,14 +175,15 @@
    ],
    "dialog": [
     {
-     "mulai": 0.05,
-     "selesai": 0.95,
-     "teks": "CUMA GARA-GARA SATU BUNGA..."
+     "mulai": 0.0,
+     "selesai": 1.587,
+     "nama": "Narator",
+     "teks": "Cuma gara-gara satu bunga..."
     }
    ]
   },
   {
-   "durasi": 1.0,
+   "durasi": 2.037,
    "lokasi": "kelas",
    "waktu": "pagi",
    "cuaca": "cerah",
@@ -234,14 +236,15 @@
    ],
    "dialog": [
     {
-     "mulai": 0.05,
-     "selesai": 0.95,
-     "teks": "SATU KELAS LANGSUNG PENUH KESALAHPAHAMAN!"
+     "mulai": 0.0,
+     "selesai": 1.587,
+     "nama": "Narator",
+     "teks": "satu kelas langsung penuh kesalahpahaman!"
     }
    ]
   },
   {
-   "durasi": 2.0,
+   "durasi": 5.154,
    "lokasi": "kota",
    "waktu": "pagi",
    "cuaca": "cerah",
@@ -265,13 +268,15 @@
    ],
    "dialog": [
     {
-     "mulai": 0.1,
-     "selesai": 1.0,
+     "mulai": 0.05,
+     "selesai": 2.615,
+     "nama": "Narator",
      "teks": "BUNGA UNTUK SIAPA?"
     },
     {
-     "mulai": 1.1,
-     "selesai": 1.95,
+     "mulai": 2.715,
+     "selesai": 4.704,
+     "nama": "Narator",
      "teks": "Episode 1: Bunga di Laci"
     }
    ]

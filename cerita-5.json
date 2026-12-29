@@ -2,7 +2,7 @@
  "judul": "Bunga untuk Siapa? Episode 1: Bunga di Laci",
  "fps": 30,
  "sinematik": true,
- "fade_out": 0.5,
+ "fade_out": 2.5,
  "karakter": {
   "Galih": {
    "preset": "GALIH",
@@ -68,64 +68,6 @@
   }
  },
  "adegan": [
-  {
-   "durasi": 4.0,
-   "lokasi": "kelas",
-   "waktu": "pagi",
-   "cuaca": "cerah",
-   "kamera": {
-    "tipe": "depan",
-    "dorong": "masuk",
-    "fokus": "Galih",
-    "jarak": 6,
-    "fov": 32,
-    "tinggi": 1.7,
-    "sasaran": 1.3
-   },
-   "aktor": [
-    {
-     "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "ngobrol",
-     "emosi": "kaget",
-     "lihat": -1
-    },
-    {
-     "nama": "Maya",
-     "x": -2.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    }
-   ],
-   "dialog": [
-    {
-     "mulai": 0.0,
-     "selesai": 3.6,
-     "teks": "Bukan! Eh, maksudku... bukan begitu...",
-     "nama": "Galih"
-    }
-   ]
-  },
   {
    "durasi": 3.52,
    "lokasi": "kelas",
@@ -291,6 +233,35 @@
      "selesai": 5.2,
      "nama": "Narator",
      "teks": "Dan untuk siapa sebenarnya bunga itu?"
+    }
+   ]
+  },
+  {
+   "durasi": 3.3,
+   "lokasi": "kelas",
+   "waktu": "sore",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "dekat",
+    "dorong": "masuk",
+    "fokus": "Dimas"
+   },
+   "aktor": [
+    {
+     "nama": "Dimas",
+     "x": 0,
+     "aksi": "duduk",
+     "emosi": "senang",
+     "z": -2.2,
+     "kegiatan": "dengar"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.4,
+     "selesai": 3.25,
+     "nama": "Narator",
+     "teks": "Tapi Dimas belum tahu..."
     }
    ]
   }

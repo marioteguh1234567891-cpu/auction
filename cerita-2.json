@@ -2,7 +2,7 @@
  "judul": "Bunga untuk Siapa? Episode 1: Bunga di Laci",
  "fps": 30,
  "sinematik": true,
- "fade_out": 0.5,
+ "fade_out": 2.5,
  "karakter": {
   "Galih": {
    "preset": "GALIH",
