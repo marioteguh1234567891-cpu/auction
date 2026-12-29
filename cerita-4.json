@@ -1,5 +1,5 @@
 {
- "judul": "Bunga untuk Siapa? Episode 1: Bunga di Laci",
+ "judul": "Bunga untuk Siapa? Part 2",
  "fps": 30,
  "sinematik": true,
  "fade_out": 2.5,
@@ -69,125 +69,80 @@
  },
  "adegan": [
   {
-   "durasi": 5.12,
-   "lokasi": "kelas",
-   "waktu": "pagi",
+   "lokasi": "kota",
+   "waktu": "sore",
    "cuaca": "cerah",
+   "durasi": 4.188,
    "kamera": {
-    "tipe": "depan",
+    "tipe": "dekat",
     "dorong": "masuk",
-    "fokus": "Dimas",
-    "jarak": 6,
-    "fov": 32,
-    "tinggi": 1.7,
-    "sasaran": 1.3
+    "fokus": "Maya"
    },
    "aktor": [
     {
-     "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "kaget"
-    },
-    {
      "nama": "Maya",
-     "x": -2.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "senang"
+     "aksi": "diam",
+     "emosi": "kaget",
+     "lihat": 1,
+     "x": -1.2
     },
     {
      "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "angkat_tangan",
-     "emosi": "senang"
+     "aksi": "diam",
+     "emosi": "kaget",
+     "lihat": -1,
+     "x": 1.2
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 4.72,
-     "teks": "Petunjuk pertama. Dari tadi, Galih lihat ke depan terus.",
-     "nama": "Dimas"
+     "selesai": 3.788,
+     "nama": "Maya",
+     "teks": "Ke kantin? Buat siapa dia bawa bunga ke kantin?"
     }
    ]
   },
   {
-   "durasi": 2.8,
-   "lokasi": "kelas",
-   "waktu": "pagi",
+   "lokasi": "kota",
+   "waktu": "sore",
    "cuaca": "cerah",
+   "durasi": 4.109,
    "kamera": {
-    "tipe": "depan",
+    "tipe": "dekat",
     "dorong": "masuk",
-    "fokus": "Maya",
-    "jarak": 6,
-    "fov": 32,
-    "tinggi": 1.7,
-    "sasaran": 1.3
+    "fokus": "Dimas"
    },
    "aktor": [
     {
-     "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "kaget"
-    },
-    {
-     "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
      "nama": "Maya",
-     "x": -2.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "ngobrol",
+     "aksi": "diam",
+     "emosi": "kaget",
+     "lihat": 1,
+     "x": -1.2
+    },
+    {
+     "nama": "Dimas",
+     "aksi": "diam",
      "emosi": "senang",
-     "lihat": 1
-    },
-    {
-     "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "senang"
+     "lihat": -1,
+     "x": 1.2
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 2.4,
-     "teks": "Di depan kan... ada Nabila!",
-     "nama": "Maya"
+     "selesai": 3.709,
+     "nama": "Dimas",
+     "teks": "Jangan-jangan... buat Nabila yang lagi jaga kantin?"
     }
    ]
   },
   {
-   "durasi": 3.36,
-   "lokasi": "kelas",
-   "waktu": "pagi",
+   "lokasi": "kota",
+   "waktu": "sore",
    "cuaca": "cerah",
+   "durasi": 2.438,
    "kamera": {
     "tipe": "dekat",
     "dorong": "masuk",
@@ -196,159 +151,73 @@
    "aktor": [
     {
      "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "ngobrol",
-     "emosi": "kaget",
-     "lihat": 1
-    },
-    {
-     "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "kaget"
+     "aksi": "diam",
+     "emosi": "senang",
+     "x": 0
     },
     {
      "nama": "Maya",
-     "x": -2.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
+     "aksi": "diam",
+     "emosi": "kaget",
+     "lihat": 1,
+     "x": -2.2
     },
     {
      "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
+     "aksi": "diam",
+     "emosi": "kaget",
+     "lihat": -1,
+     "x": 2.2
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 2.96,
-     "teks": "Hah? Bunga itu... buat aku?",
-     "nama": "Nabila"
+     "selesai": 2.038,
+     "nama": "Nabila",
+     "teks": "Kalian ngapain di sini?"
     }
    ]
   },
   {
-   "durasi": 2.594,
-   "lokasi": "kelas",
-   "waktu": "pagi",
+   "lokasi": "kota",
+   "waktu": "sore",
    "cuaca": "cerah",
+   "durasi": 4.371,
    "kamera": {
-    "tipe": "depan",
+    "tipe": "dekat",
     "dorong": "masuk",
-    "fokus": "Dimas",
-    "jarak": 6,
-    "fov": 32,
-    "tinggi": 1.7,
-    "sasaran": 1.3
+    "fokus": "Maya"
    },
    "aktor": [
-    {
-     "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "senang"
-    },
-    {
-     "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "kaget"
-    },
     {
      "nama": "Maya",
-     "x": -2.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "tawa"
-    },
-    {
-     "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "angkat_tangan",
-     "emosi": "tawa"
-    }
-   ],
-   "dialog": [
-    {
-     "mulai": 0.0,
-     "selesai": 2.194,
-     "teks": "Cieeee, Galih!",
-     "nama": "Dimas"
-    }
-   ]
-  },
-  {
-   "durasi": 4.0,
-   "lokasi": "kelas",
-   "waktu": "pagi",
-   "cuaca": "cerah",
-   "kamera": {
-    "tipe": "depan",
-    "dorong": "masuk",
-    "fokus": "Galih",
-    "jarak": 6,
-    "fov": 32,
-    "tinggi": 1.7,
-    "sasaran": 1.3
-   },
-   "aktor": [
-    {
-     "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "ngobrol",
+     "aksi": "diam",
      "emosi": "kaget",
-     "lihat": -1
+     "lihat": 1,
+     "x": -1.6
     },
     {
-     "nama": "Maya",
-     "x": -2.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
+     "nama": "Nabila",
+     "aksi": "diam",
+     "emosi": "senang",
+     "lihat": -1,
+     "x": 0.6
     },
     {
      "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
+     "aksi": "diam",
+     "emosi": "kaget",
+     "lihat": -1,
+     "x": 2.6
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 3.6,
-     "teks": "Bukan! Eh, maksudku... bukan begitu...",
-     "nama": "Galih"
+     "selesai": 3.971,
+     "nama": "Maya",
+     "teks": "Eh, Nabila! Kami cuma... lewat!"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "judul": "Bunga untuk Siapa? Episode 1: Bunga di Laci",
+ "judul": "Bunga untuk Siapa? Part 2",
  "fps": 30,
  "sinematik": true,
  "fade_out": 2.5,
@@ -69,189 +69,160 @@
  },
  "adegan": [
   {
-   "durasi": 4.8,
-   "lokasi": "kelas",
-   "waktu": "pagi",
+   "lokasi": "kota",
+   "waktu": "sore",
    "cuaca": "cerah",
+   "durasi": 3.561,
    "kamera": {
-    "tipe": "depan",
-    "dorong": "tetap",
-    "fokus": "semua",
-    "jarak": 9,
-    "fov": 42,
-    "tinggi": 2.5,
-    "sasaran": 1.5,
-    "tebar": 2.5
-   },
-   "aktor": [
-    {
-     "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Maya",
-     "x": -2.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "ngobrol",
-     "emosi": "senang",
-     "lihat": 1
-    },
-    {
-     "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "senang"
-    }
-   ],
-   "dialog": [
-    {
-     "mulai": 0.0,
-     "selesai": 4.4,
-     "teks": "Belum sampai bel masuk, berita itu sudah sampai ke meja belakang.",
-     "nama": "Narator"
-    }
-   ]
-  },
-  {
-   "durasi": 3.44,
-   "lokasi": "kelas",
-   "waktu": "pagi",
-   "cuaca": "cerah",
-   "kamera": {
-    "tipe": "depan",
+    "tipe": "dekat",
     "dorong": "masuk",
-    "fokus": "Maya",
-    "jarak": 6,
-    "fov": 32,
-    "tinggi": 1.7,
-    "sasaran": 1.3
+    "fokus": "Galih"
    },
    "aktor": [
     {
-     "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
      "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Maya",
-     "x": -2.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "ngobrol",
-     "emosi": "senang",
-     "lihat": 1
-    },
-    {
-     "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "kaget"
-    }
-   ],
-   "dialog": [
-    {
-     "mulai": 0.0,
-     "selesai": 3.04,
-     "teks": "Dim, sumpah. Aku lihat sendiri.",
-     "nama": "Maya"
-    }
-   ]
-  },
-  {
-   "durasi": 3.12,
-   "lokasi": "kelas",
-   "waktu": "pagi",
-   "cuaca": "cerah",
-   "kamera": {
-    "tipe": "depan",
-    "dorong": "masuk",
-    "fokus": "Dimas",
-    "jarak": 6,
-    "fov": 32,
-    "tinggi": 1.7,
-    "sasaran": 1.3
-   },
-   "aktor": [
-    {
-     "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Maya",
-     "x": -2.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "senang"
-    },
-    {
-     "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "ngobrol",
+     "aksi": "jalan",
      "emosi": "kaget",
-     "lihat": -1
+     "x": 0
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 2.72,
-     "teks": "Buat siapa? Cepat, buat siapa?!",
-     "nama": "Dimas"
+     "selesai": 3.161,
+     "nama": "Galih",
+     "teks": "Semoga hari ini tidak ada yang melihat..."
     }
    ]
   },
   {
-   "durasi": 4.0,
-   "lokasi": "kelas",
-   "waktu": "pagi",
+   "lokasi": "kota",
+   "waktu": "sore",
    "cuaca": "cerah",
+   "durasi": 4.762,
+   "kamera": {
+    "tipe": "dekat",
+    "dorong": "masuk",
+    "fokus": "Maya"
+   },
+   "aktor": [
+    {
+     "nama": "Galih",
+     "aksi": "diam",
+     "emosi": "kaget",
+     "barang": "bunga",
+     "x": -1.6
+    },
+    {
+     "nama": "Maya",
+     "aksi": "diam",
+     "emosi": "kaget",
+     "lihat": -1,
+     "x": 1.2
+    },
+    {
+     "nama": "Dimas",
+     "aksi": "diam",
+     "emosi": "kaget",
+     "lihat": -1,
+     "x": 2.8
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 1.78,
+     "nama": "Maya",
+     "teks": "Dim, dia berhenti."
+    },
+    {
+     "mulai": 2.18,
+     "selesai": 4.362,
+     "nama": "Maya",
+     "teks": "Dia ngeluarin sesuatu dari tasnya!"
+    }
+   ]
+  },
+  {
+   "lokasi": "kota",
+   "waktu": "sore",
+   "cuaca": "cerah",
+   "durasi": 2.986,
+   "kamera": {
+    "tipe": "dekat",
+    "dorong": "masuk",
+    "fokus": "Dimas"
+   },
+   "aktor": [
+    {
+     "nama": "Galih",
+     "aksi": "diam",
+     "emosi": "kaget",
+     "barang": "bunga",
+     "x": -1.6
+    },
+    {
+     "nama": "Maya",
+     "aksi": "diam",
+     "emosi": "kaget",
+     "lihat": -1,
+     "x": 1.2
+    },
+    {
+     "nama": "Dimas",
+     "aksi": "diam",
+     "emosi": "kaget",
+     "lihat": -1,
+     "x": 2.8
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 2.586,
+     "nama": "Dimas",
+     "teks": "Itu... bunga yang kemarin!"
+    }
+   ]
+  },
+  {
+   "lokasi": "kota",
+   "waktu": "sore",
+   "cuaca": "cerah",
+   "durasi": 2.5,
+   "kamera": {
+    "tipe": "dekat",
+    "dorong": "masuk",
+    "fokus": "Galih"
+   },
+   "aktor": [
+    {
+     "nama": "Galih",
+     "aksi": "diam",
+     "emosi": "kaget",
+     "barang": "bunga",
+     "lihat": -1,
+     "x": 0
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 2.5,
+     "nama": "Narator",
+     "teks": "Galih menoleh ke kiri dan ke kanan,"
+    }
+   ]
+  },
+  {
+   "lokasi": "kota",
+   "waktu": "sore",
+   "cuaca": "cerah",
+   "durasi": 3.699,
    "kamera": {
     "tipe": "depan",
-    "dorong": "masuk",
-    "fokus": "Dimas",
+    "dorong": "keluar",
+    "fokus": "Galih",
     "jarak": 6,
     "fov": 32,
     "tinggi": 1.7,
@@ -259,44 +230,19 @@
    },
    "aktor": [
     {
-     "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
      "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Maya",
-     "x": -2.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "senang"
-    },
-    {
-     "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "angkat_tangan",
-     "emosi": "senang"
+     "aksi": "jalan",
+     "emosi": "netral",
+     "barang": "bunga",
+     "x": 0
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 3.6,
-     "teks": "Dimas langsung mengangkat diri menjadi detektif kelas.",
-     "nama": "Narator"
+     "selesai": 3.299,
+     "nama": "Narator",
+     "teks": "lalu berjalan masuk ke kantin yang sudah sepi."
     }
    ]
   }

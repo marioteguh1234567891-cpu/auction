@@ -1,5 +1,5 @@
 {
- "judul": "Bunga untuk Siapa? Episode 1: Bunga di Laci",
+ "judul": "Bunga untuk Siapa? Part 2",
  "fps": 30,
  "sinematik": true,
  "fade_out": 2.5,
@@ -69,10 +69,191 @@
  },
  "adegan": [
   {
-   "durasi": 1.637,
    "lokasi": "kelas",
-   "waktu": "pagi",
+   "waktu": "sore",
    "cuaca": "cerah",
+   "durasi": 3.06,
+   "kamera": {
+    "tipe": "dekat",
+    "dorong": "masuk",
+    "fokus": "Maya"
+   },
+   "aktor": [
+    {
+     "nama": "Galih",
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "kegiatan": "dengar",
+     "barang": "bunga",
+     "x": 0,
+     "z": 0
+    },
+    {
+     "nama": "Nabila",
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "kegiatan": "dengar",
+     "lihat": 1,
+     "x": -2.0,
+     "z": 0
+    },
+    {
+     "nama": "Maya",
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "kegiatan": "ngobrol",
+     "lihat": 1,
+     "x": -2.0,
+     "z": -2.2
+    },
+    {
+     "nama": "Dimas",
+     "aksi": "duduk",
+     "emosi": "tawa",
+     "kegiatan": "angkat_tangan",
+     "x": 0,
+     "z": -2.2
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 3.06,
+     "nama": "Narator",
+     "teks": "Kemarin satu kelas heboh gara-gara bunga."
+    }
+   ]
+  },
+  {
+   "lokasi": "kelas",
+   "waktu": "sore",
+   "cuaca": "cerah",
+   "durasi": 4.027,
+   "kamera": {
+    "tipe": "dekat",
+    "dorong": "masuk",
+    "fokus": "Dimas"
+   },
+   "aktor": [
+    {
+     "nama": "Galih",
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "kegiatan": "dengar",
+     "barang": "bunga",
+     "x": 0,
+     "z": 0
+    },
+    {
+     "nama": "Nabila",
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "kegiatan": "dengar",
+     "lihat": 1,
+     "x": -2.0,
+     "z": 0
+    },
+    {
+     "nama": "Maya",
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "kegiatan": "ngobrol",
+     "lihat": 1,
+     "x": -2.0,
+     "z": -2.2
+    },
+    {
+     "nama": "Dimas",
+     "aksi": "duduk",
+     "emosi": "tawa",
+     "kegiatan": "angkat_tangan",
+     "x": 0,
+     "z": -2.2
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 3.627,
+     "nama": "Narator",
+     "teks": "Hari ini, Maya dan Dimas jadi mata-mata!"
+    }
+   ]
+  },
+  {
+   "lokasi": "kota",
+   "waktu": "sore",
+   "cuaca": "cerah",
+   "durasi": 3.091,
+   "kamera": {
+    "tipe": "depan",
+    "dorong": "masuk",
+    "fokus": "Galih",
+    "jarak": 6,
+    "fov": 32,
+    "tinggi": 1.7,
+    "sasaran": 1.3
+   },
+   "aktor": [
+    {
+     "nama": "Galih",
+     "aksi": "jalan",
+     "emosi": "senang",
+     "barang": "bunga",
+     "x": 0
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 1.52,
+     "nama": "Narator",
+     "teks": "BUNGA UNTUK SIAPA?"
+    },
+    {
+     "mulai": 1.52,
+     "selesai": 2.691,
+     "nama": "Narator",
+     "teks": "Part 2"
+    }
+   ]
+  },
+  {
+   "lokasi": "kota",
+   "waktu": "sore",
+   "cuaca": "cerah",
+   "durasi": 3.42,
+   "kamera": {
+    "tipe": "depan",
+    "dorong": "masuk",
+    "fokus": "Galih",
+    "jarak": 6,
+    "fov": 32,
+    "tinggi": 1.7,
+    "sasaran": 1.3
+   },
+   "aktor": [
+    {
+     "nama": "Galih",
+     "aksi": "jalan",
+     "emosi": "netral",
+     "x": 0
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 3.42,
+     "nama": "Narator",
+     "teks": "Sepulang sekolah, Galih tidak langsung pulang."
+    }
+   ]
+  },
+  {
+   "lokasi": "kota",
+   "waktu": "sore",
+   "cuaca": "cerah",
+   "durasi": 5.731,
    "kamera": {
     "tipe": "dekat",
     "dorong": "masuk",
@@ -81,237 +262,17 @@
    "aktor": [
     {
      "nama": "Galih",
-     "x": 0,
-     "aksi": "duduk",
-     "emosi": "kaget",
-     "z": 0,
-     "kegiatan": "dengar",
-     "barang": "bunga"
-    },
-    {
-     "nama": "Nabila",
-     "x": -2.0,
-     "aksi": "duduk",
-     "emosi": "kaget",
-     "z": 0,
-     "kegiatan": "dengar",
-     "lihat": 1
-    },
-    {
-     "nama": "Maya",
-     "x": -2.0,
-     "aksi": "duduk",
-     "emosi": "kaget",
-     "z": -2.2,
-     "kegiatan": "ngobrol",
-     "lihat": 1
-    },
-    {
-     "nama": "Dimas",
-     "x": 0,
-     "aksi": "duduk",
-     "emosi": "kaget",
-     "z": -2.2,
-     "kegiatan": "dengar",
-     "lihat": -1
-    }
-   ],
-   "dialog": [
-    {
-     "mulai": 0.05,
-     "selesai": 1.587,
-     "nama": "Narator",
-     "teks": "Cuma gara-gara satu bunga..."
-    }
-   ]
-  },
-  {
-   "durasi": 1.637,
-   "lokasi": "kelas",
-   "waktu": "pagi",
-   "cuaca": "cerah",
-   "kamera": {
-    "tipe": "dekat",
-    "dorong": "masuk",
-    "fokus": "Maya"
-   },
-   "aktor": [
-    {
-     "nama": "Maya",
-     "x": -2.0,
-     "aksi": "duduk",
-     "emosi": "kaget",
-     "z": -2.2,
-     "kegiatan": "ngobrol",
-     "lihat": 1
-    },
-    {
-     "nama": "Dimas",
-     "x": 0,
-     "aksi": "duduk",
-     "emosi": "kaget",
-     "z": -2.2,
-     "kegiatan": "dengar",
-     "lihat": -1
-    },
-    {
-     "nama": "Galih",
-     "x": 0,
-     "aksi": "duduk",
-     "emosi": "kaget",
-     "z": 0,
-     "kegiatan": "dengar",
-     "barang": "bunga"
-    },
-    {
-     "nama": "Nabila",
-     "x": -2.0,
-     "aksi": "duduk",
-     "emosi": "senang",
-     "z": 0,
-     "kegiatan": "dengar",
-     "lihat": 1
-    }
-   ],
-   "dialog": [
-    {
-     "mulai": 0.0,
-     "selesai": 1.587,
-     "nama": "Narator",
-     "teks": "Cuma gara-gara satu bunga..."
-    }
-   ]
-  },
-  {
-   "durasi": 2.037,
-   "lokasi": "kelas",
-   "waktu": "pagi",
-   "cuaca": "cerah",
-   "kamera": {
-    "tipe": "depan",
-    "dorong": "masuk",
-    "fokus": "semua",
-    "jarak": 6,
-    "fov": 34,
-    "tinggi": 1.8,
-    "sasaran": 1.3,
-    "tebar": 2.5
-   },
-   "aktor": [
-    {
-     "nama": "Nabila",
-     "x": -2.0,
-     "aksi": "duduk",
-     "emosi": "senang",
-     "z": 0,
-     "kegiatan": "dengar",
-     "lihat": 1
-    },
-    {
-     "nama": "Galih",
-     "x": 0,
-     "aksi": "duduk",
-     "emosi": "kaget",
-     "z": 0,
-     "kegiatan": "dengar",
-     "barang": "bunga"
-    },
-    {
-     "nama": "Maya",
-     "x": -2.0,
-     "aksi": "duduk",
-     "emosi": "tawa",
-     "z": -2.2,
-     "kegiatan": "ngobrol",
-     "lihat": 1
-    },
-    {
-     "nama": "Dimas",
-     "x": 0,
-     "aksi": "duduk",
-     "emosi": "tawa",
-     "z": -2.2,
-     "kegiatan": "angkat_tangan"
-    }
-   ],
-   "dialog": [
-    {
-     "mulai": 0.0,
-     "selesai": 1.587,
-     "nama": "Narator",
-     "teks": "satu kelas langsung penuh kesalahpahaman!"
-    }
-   ]
-  },
-  {
-   "durasi": 5.154,
-   "lokasi": "kota",
-   "waktu": "pagi",
-   "cuaca": "cerah",
-   "kamera": {
-    "tipe": "depan",
-    "dorong": "masuk",
-    "fokus": "Galih",
-    "jarak": 6,
-    "fov": 32,
-    "tinggi": 1.7,
-    "sasaran": 1.3
-   },
-   "aktor": [
-    {
-     "nama": "Galih",
-     "x": 0,
      "aksi": "jalan",
-     "emosi": "senang",
-     "barang": "bunga"
-    }
-   ],
-   "dialog": [
-    {
-     "mulai": 0.05,
-     "selesai": 2.615,
-     "nama": "Narator",
-     "teks": "BUNGA UNTUK SIAPA?"
-    },
-    {
-     "mulai": 2.715,
-     "selesai": 4.704,
-     "nama": "Narator",
-     "teks": "Episode 1: Bunga di Laci"
-    }
-   ]
-  },
-  {
-   "durasi": 10.24,
-   "lokasi": "kota",
-   "waktu": "pagi",
-   "cuaca": "cerah",
-   "kamera": {
-    "tipe": "depan",
-    "dorong": "masuk",
-    "fokus": "Galih",
-    "jarak": 6,
-    "fov": 32,
-    "tinggi": 1.7,
-    "sasaran": 1.3
-   },
-   "aktor": [
-    {
-     "nama": "Galih",
-     "x": 0,
-     "aksi": "jalan",
-     "emosi": "netral",
-     "barang": "bunga",
-     "warna_barang": "#e8527a",
-     "gaya": "santai"
+     "emosi": "kaget",
+     "x": 0
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 9.84,
-     "teks": "Pagi itu, Galih berjalan pelan sekali. Di tangannya ada sesuatu yang belum pernah ia bawa ke sekolah. Setangkai bunga.",
-     "nama": "Narator"
+     "selesai": 5.331,
+     "nama": "Narator",
+     "teks": "Ia berjalan ke arah kantin, sambil menyembunyikan sesuatu di tasnya."
     }
    ]
   }

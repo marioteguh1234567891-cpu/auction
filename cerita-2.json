@@ -1,5 +1,5 @@
 {
- "judul": "Bunga untuk Siapa? Episode 1: Bunga di Laci",
+ "judul": "Bunga untuk Siapa? Part 2",
  "fps": 30,
  "sinematik": true,
  "fade_out": 2.5,
@@ -69,44 +69,84 @@
  },
  "adegan": [
   {
-   "durasi": 3.28,
    "lokasi": "kota",
-   "waktu": "pagi",
+   "waktu": "sore",
    "cuaca": "cerah",
+   "durasi": 3.717,
    "kamera": {
     "tipe": "dekat",
     "dorong": "masuk",
-    "fokus": "Galih"
+    "fokus": "Maya"
    },
    "aktor": [
     {
-     "nama": "Galih",
-     "x": 0,
+     "nama": "Maya",
      "aksi": "jalan",
      "emosi": "kaget",
-     "barang": "bunga",
-     "warna_barang": "#e8527a",
-     "gaya": "santai"
+     "lihat": 1,
+     "x": -1.2
+    },
+    {
+     "nama": "Dimas",
+     "aksi": "jalan",
+     "emosi": "kaget",
+     "lihat": -1,
+     "x": 1.2
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 2.88,
-     "teks": "Aduh... jangan sampai ada yang lihat.",
-     "nama": "Galih"
+     "selesai": 3.317,
+     "nama": "Maya",
+     "teks": "Dim, lihat itu, dia ke kantin lagi."
     }
    ]
   },
   {
-   "durasi": 7.92,
    "lokasi": "kota",
-   "waktu": "pagi",
+   "waktu": "sore",
    "cuaca": "cerah",
+   "durasi": 4.684,
+   "kamera": {
+    "tipe": "dekat",
+    "dorong": "masuk",
+    "fokus": "Dimas"
+   },
+   "aktor": [
+    {
+     "nama": "Maya",
+     "aksi": "diam",
+     "emosi": "senang",
+     "lihat": 1,
+     "x": -1.2
+    },
+    {
+     "nama": "Dimas",
+     "aksi": "diam",
+     "emosi": "senang",
+     "lihat": -1,
+     "x": 1.2
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 4.284,
+     "nama": "Dimas",
+     "teks": "Misi pengintaian dimulai. Jangan sampai ketahuan!"
+    }
+   ]
+  },
+  {
+   "lokasi": "kota",
+   "waktu": "sore",
+   "cuaca": "cerah",
+   "durasi": 3.36,
    "kamera": {
     "tipe": "depan",
     "dorong": "masuk",
-    "fokus": "Galih",
+    "fokus": "semua",
     "jarak": 6,
     "fov": 32,
     "tinggi": 1.7,
@@ -115,34 +155,39 @@
    "aktor": [
     {
      "nama": "Galih",
-     "x": -1.2,
      "aksi": "jalan",
-     "emosi": "kaget",
-     "barang": "bunga",
-     "warna_barang": "#e8527a"
+     "emosi": "netral",
+     "x": -2.4
     },
     {
      "nama": "Maya",
-     "x": 1.2,
      "aksi": "jalan",
      "emosi": "kaget",
-     "gaya": "riang"
+     "lihat": -1,
+     "x": 0.6
+    },
+    {
+     "nama": "Dimas",
+     "aksi": "jalan",
+     "emosi": "kaget",
+     "lihat": -1,
+     "x": 2.4
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 7.52,
-     "teks": "Sayangnya, ada satu orang yang melihat. Dan itu orang yang paling tidak bisa menyimpan rahasia.",
-     "nama": "Narator"
+     "selesai": 3.36,
+     "nama": "Narator",
+     "teks": "Maya dan Dimas membuntuti Galih dari jauh,"
     }
    ]
   },
   {
-   "durasi": 3.28,
    "lokasi": "kota",
-   "waktu": "pagi",
+   "waktu": "sore",
    "cuaca": "cerah",
+   "durasi": 3.649,
    "kamera": {
     "tipe": "dekat",
     "dorong": "masuk",
@@ -150,27 +195,26 @@
    },
    "aktor": [
     {
-     "nama": "Galih",
-     "x": -1.2,
-     "aksi": "jalan",
+     "nama": "Maya",
+     "aksi": "diam",
      "emosi": "kaget",
-     "barang": "bunga",
-     "warna_barang": "#e8527a"
+     "lihat": 1,
+     "x": -1.2
     },
     {
-     "nama": "Maya",
-     "x": 1.2,
-     "aksi": "jalan",
+     "nama": "Dimas",
+     "aksi": "diam",
      "emosi": "kaget",
-     "gaya": "riang"
+     "lihat": -1,
+     "x": 1.2
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 2.88,
-     "teks": "Galih?! Bawa BUNGA?!",
-     "nama": "Maya"
+     "selesai": 3.249,
+     "nama": "Narator",
+     "teks": "bersembunyi di balik pohon dan gerobak kosong."
     }
    ]
   }

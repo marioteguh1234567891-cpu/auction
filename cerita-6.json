@@ -1,5 +1,5 @@
 {
- "judul": "Bunga untuk Siapa? Episode 1: Bunga di Laci",
+ "judul": "Bunga untuk Siapa? Part 2",
  "fps": 30,
  "sinematik": true,
  "fade_out": 2.5,
@@ -69,115 +69,96 @@
  },
  "adegan": [
   {
-   "durasi": 3.3,
-   "lokasi": "kelas",
-   "waktu": "sore",
+   "lokasi": "kota",
+   "waktu": "malam",
    "cuaca": "cerah",
+   "durasi": 2.58,
    "kamera": {
     "tipe": "dekat",
     "dorong": "masuk",
-    "fokus": "Dimas"
+    "fokus": "Galih"
    },
    "aktor": [
     {
-     "nama": "Dimas",
-     "x": 0,
-     "aksi": "duduk",
+     "nama": "Galih",
+     "aksi": "diam",
      "emosi": "kaget",
-     "z": -2.2,
-     "kegiatan": "dengar",
-     "lihat": -1
+     "barang": "bunga",
+     "lihat": -1,
+     "x": 0
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 2.85,
+     "selesai": 2.58,
      "nama": "Narator",
-     "teks": "ternyata ada sesuatu yang jauh lebih mencurigakan."
+     "teks": "Tapi sebelum Galih sempat menjelaskan,"
     }
    ]
   },
   {
-   "durasi": 3.247,
-   "lokasi": "kelas",
-   "waktu": "sore",
+   "lokasi": "kota",
+   "waktu": "malam",
    "cuaca": "cerah",
+   "durasi": 3.462,
    "kamera": {
     "tipe": "dekat",
     "dorong": "masuk",
-    "fokus": "Nabila"
+    "fokus": "Galih"
    },
    "aktor": [
     {
-     "nama": "Nabila",
-     "x": -2.0,
-     "aksi": "duduk",
-     "emosi": "senang",
-     "z": 0,
-     "kegiatan": "ngobrol"
-    },
-    {
-     "nama": "Dimas",
-     "x": 0,
-     "aksi": "duduk",
+     "nama": "Galih",
+     "aksi": "diam",
      "emosi": "kaget",
-     "z": -2.2,
-     "kegiatan": "dengar",
-     "lihat": -1
+     "barang": "bunga",
+     "lihat": 1,
+     "x": 0
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 2.797,
-     "nama": "Nabila",
-     "teks": "Eh... jangan bilang siapa-siapa, ya."
+     "selesai": 3.062,
+     "nama": "Narator",
+     "teks": "seseorang dari dalam kantin memanggil namanya."
     }
    ]
   },
   {
-   "durasi": 4.919,
-   "lokasi": "kelas",
-   "waktu": "sore",
+   "lokasi": "kota",
+   "waktu": "malam",
    "cuaca": "cerah",
+   "durasi": 4.527,
    "kamera": {
     "tipe": "dekat",
     "dorong": "keluar",
-    "fokus": "Dimas"
+    "fokus": "Galih"
    },
    "aktor": [
     {
-     "nama": "Dimas",
-     "x": 0,
-     "aksi": "jalan",
+     "nama": "Galih",
+     "aksi": "diam",
      "emosi": "kaget",
-     "lihat": -1
-    },
-    {
-     "nama": "Nabila",
-     "x": -2.0,
-     "aksi": "duduk",
-     "emosi": "senang",
-     "z": 0,
-     "kegiatan": "dengar",
-     "lihat": 1
+     "barang": "bunga",
+     "x": 0
     }
    ],
    "dialog": [
     {
      "mulai": 0.0,
-     "selesai": 4.469,
+     "selesai": 4.127,
      "nama": "Narator",
-     "teks": "Dan ternyata... bukan cuma Galih yang menyimpan rahasia."
+     "teks": "Dan bunga itu... akhirnya berpindah tangan."
     }
    ]
   },
   {
-   "durasi": 4.0,
    "lokasi": "studio",
    "waktu": "malam",
    "cuaca": "cerah",
+   "durasi": 1.889,
    "kamera": {
     "tipe": "orbit",
     "dorong": "masuk",
@@ -193,35 +174,88 @@
    "aktor": [
     {
      "nama": "Maya",
-     "x": -3,
      "aksi": "diam",
-     "emosi": "senang"
+     "emosi": "senang",
+     "x": -3
     },
     {
      "nama": "Galih",
-     "x": 0,
      "aksi": "diam",
      "emosi": "kaget",
-     "barang": "bunga"
+     "barang": "bunga",
+     "x": 0
     },
     {
      "nama": "Nabila",
-     "x": 1.6,
      "aksi": "diam",
-     "emosi": "senang"
+     "emosi": "senang",
+     "x": 1.6
     },
     {
      "nama": "Dimas",
-     "x": 3.2,
      "aksi": "diam",
-     "emosi": "kaget"
+     "emosi": "kaget",
+     "x": 3.2
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 1.489,
+     "nama": "Narator",
+     "teks": "Part tiga!"
+    }
+   ]
+  },
+  {
+   "lokasi": "studio",
+   "waktu": "malam",
+   "cuaca": "cerah",
+   "durasi": 4.0,
+   "kamera": {
+    "tipe": "orbit",
+    "dorong": "masuk",
+    "fokus": "semua",
+    "dari": -0.4,
+    "ke": 0.4,
+    "jarak": 7,
+    "fov": 38,
+    "tinggi": 2.0,
+    "sasaran": 1.4,
+    "tebar": 2.5
+   },
+   "aktor": [
+    {
+     "nama": "Maya",
+     "aksi": "diam",
+     "emosi": "senang",
+     "x": -3
+    },
+    {
+     "nama": "Galih",
+     "aksi": "diam",
+     "emosi": "kaget",
+     "barang": "bunga",
+     "x": 0
+    },
+    {
+     "nama": "Nabila",
+     "aksi": "diam",
+     "emosi": "senang",
+     "x": 1.6
+    },
+    {
+     "nama": "Dimas",
+     "aksi": "diam",
+     "emosi": "kaget",
+     "x": 3.2
     }
    ],
    "dialog": [
     {
      "mulai": 0.3,
      "selesai": 3.9,
-     "teks": "PART 2"
+     "teks": "PART 3"
     }
    ]
   }
