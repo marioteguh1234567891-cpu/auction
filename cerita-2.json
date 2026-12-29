@@ -69,29 +69,43 @@
  },
  "adegan": [
   {
-   "lokasi": "kota",
+   "lokasi": "sawah",
    "waktu": "sore",
    "cuaca": "cerah",
    "durasi": 3.717,
    "kamera": {
-    "tipe": "dekat",
+    "tipe": "depan",
     "dorong": "masuk",
-    "fokus": "Maya"
+    "fokus": "semua",
+    "jarak": 7,
+    "fov": 38,
+    "tinggi": 1.9,
+    "sasaran": 1.3,
+    "tebar": 2.2
    },
    "aktor": [
     {
-     "nama": "Maya",
+     "nama": "Galih",
+     "x": 0,
      "aksi": "jalan",
+     "emosi": "netral",
+     "z": -3
+    },
+    {
+     "nama": "Maya",
+     "x": -2.7,
+     "aksi": "diam",
      "emosi": "kaget",
-     "lihat": 1,
-     "x": -1.2
+     "z": 0,
+     "lihat": 1
     },
     {
      "nama": "Dimas",
-     "aksi": "jalan",
+     "x": 2.7,
+     "aksi": "diam",
      "emosi": "kaget",
-     "lihat": -1,
-     "x": 1.2
+     "z": 0,
+     "lihat": -1
     }
    ],
    "dialog": [
@@ -104,29 +118,43 @@
    ]
   },
   {
-   "lokasi": "kota",
+   "lokasi": "sawah",
    "waktu": "sore",
    "cuaca": "cerah",
    "durasi": 4.684,
    "kamera": {
-    "tipe": "dekat",
+    "tipe": "depan",
     "dorong": "masuk",
-    "fokus": "Dimas"
+    "fokus": "semua",
+    "jarak": 7,
+    "fov": 38,
+    "tinggi": 1.9,
+    "sasaran": 1.3,
+    "tebar": 2.2
    },
    "aktor": [
     {
+     "nama": "Galih",
+     "x": 0,
+     "aksi": "jalan",
+     "emosi": "netral",
+     "z": -3
+    },
+    {
      "nama": "Maya",
+     "x": -2.7,
      "aksi": "diam",
-     "emosi": "senang",
-     "lihat": 1,
-     "x": -1.2
+     "emosi": "kaget",
+     "z": 0,
+     "lihat": 1
     },
     {
      "nama": "Dimas",
+     "x": 2.7,
      "aksi": "diam",
-     "emosi": "senang",
-     "lihat": -1,
-     "x": 1.2
+     "emosi": "kaget",
+     "z": 0,
+     "lihat": -1
     }
    ],
    "dialog": [
@@ -139,7 +167,7 @@
    ]
   },
   {
-   "lokasi": "kota",
+   "lokasi": "sawah",
    "waktu": "sore",
    "cuaca": "cerah",
    "durasi": 3.36,
@@ -147,31 +175,35 @@
     "tipe": "depan",
     "dorong": "masuk",
     "fokus": "semua",
-    "jarak": 6,
-    "fov": 32,
-    "tinggi": 1.7,
-    "sasaran": 1.3
+    "jarak": 7,
+    "fov": 38,
+    "tinggi": 1.9,
+    "sasaran": 1.3,
+    "tebar": 2.2
    },
    "aktor": [
     {
      "nama": "Galih",
+     "x": 0,
      "aksi": "jalan",
      "emosi": "netral",
-     "x": -2.4
+     "z": -4
     },
     {
      "nama": "Maya",
+     "x": -2.7,
      "aksi": "jalan",
      "emosi": "kaget",
-     "lihat": -1,
-     "x": 0.6
+     "z": 0,
+     "lihat": 1
     },
     {
      "nama": "Dimas",
+     "x": 2.7,
      "aksi": "jalan",
      "emosi": "kaget",
-     "lihat": -1,
-     "x": 2.4
+     "z": 0,
+     "lihat": -1
     }
    ],
    "dialog": [
@@ -184,29 +216,43 @@
    ]
   },
   {
-   "lokasi": "kota",
+   "lokasi": "sawah",
    "waktu": "sore",
    "cuaca": "cerah",
    "durasi": 3.649,
    "kamera": {
-    "tipe": "dekat",
+    "tipe": "depan",
     "dorong": "masuk",
-    "fokus": "Maya"
+    "fokus": "semua",
+    "jarak": 8,
+    "fov": 38,
+    "tinggi": 1.9,
+    "sasaran": 1.3,
+    "tebar": 2.2
    },
    "aktor": [
     {
+     "nama": "Galih",
+     "x": 0,
+     "aksi": "jalan",
+     "emosi": "netral",
+     "z": -4
+    },
+    {
      "nama": "Maya",
+     "x": -2.9,
      "aksi": "diam",
      "emosi": "kaget",
-     "lihat": 1,
-     "x": -1.2
+     "z": 0,
+     "lihat": 1
     },
     {
      "nama": "Dimas",
+     "x": 2.9,
      "aksi": "diam",
      "emosi": "kaget",
-     "lihat": -1,
-     "x": 1.2
+     "z": 0,
+     "lihat": -1
     }
    ],
    "dialog": [

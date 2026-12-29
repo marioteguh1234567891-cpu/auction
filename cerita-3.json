@@ -69,7 +69,7 @@
  },
  "adegan": [
   {
-   "lokasi": "kota",
+   "lokasi": "sawah",
    "waktu": "sore",
    "cuaca": "cerah",
    "durasi": 3.561,
@@ -96,36 +96,44 @@
    ]
   },
   {
-   "lokasi": "kota",
+   "lokasi": "sawah",
    "waktu": "sore",
    "cuaca": "cerah",
    "durasi": 4.762,
    "kamera": {
-    "tipe": "dekat",
+    "tipe": "depan",
     "dorong": "masuk",
-    "fokus": "Maya"
+    "fokus": "semua",
+    "jarak": 7,
+    "fov": 38,
+    "tinggi": 1.9,
+    "sasaran": 1.3,
+    "tebar": 2.2
    },
    "aktor": [
     {
      "nama": "Galih",
+     "x": 0,
      "aksi": "diam",
      "emosi": "kaget",
-     "barang": "bunga",
-     "x": -1.6
+     "z": -2,
+     "barang": "bunga"
     },
     {
      "nama": "Maya",
+     "x": -2.9,
      "aksi": "diam",
      "emosi": "kaget",
-     "lihat": -1,
-     "x": 1.2
+     "z": 0,
+     "lihat": 1
     },
     {
      "nama": "Dimas",
+     "x": 2.9,
      "aksi": "diam",
      "emosi": "kaget",
-     "lihat": -1,
-     "x": 2.8
+     "z": 0,
+     "lihat": -1
     }
    ],
    "dialog": [
@@ -144,36 +152,44 @@
    ]
   },
   {
-   "lokasi": "kota",
+   "lokasi": "sawah",
    "waktu": "sore",
    "cuaca": "cerah",
    "durasi": 2.986,
    "kamera": {
-    "tipe": "dekat",
+    "tipe": "depan",
     "dorong": "masuk",
-    "fokus": "Dimas"
+    "fokus": "semua",
+    "jarak": 7,
+    "fov": 38,
+    "tinggi": 1.9,
+    "sasaran": 1.3,
+    "tebar": 2.2
    },
    "aktor": [
     {
      "nama": "Galih",
+     "x": 0,
      "aksi": "diam",
      "emosi": "kaget",
-     "barang": "bunga",
-     "x": -1.6
+     "z": -2,
+     "barang": "bunga"
     },
     {
      "nama": "Maya",
+     "x": -2.9,
      "aksi": "diam",
      "emosi": "kaget",
-     "lihat": -1,
-     "x": 1.2
+     "z": 0,
+     "lihat": 1
     },
     {
      "nama": "Dimas",
+     "x": 2.9,
      "aksi": "diam",
      "emosi": "kaget",
-     "lihat": -1,
-     "x": 2.8
+     "z": 0,
+     "lihat": -1
     }
    ],
    "dialog": [
@@ -186,7 +202,7 @@
    ]
   },
   {
-   "lokasi": "kota",
+   "lokasi": "sawah",
    "waktu": "sore",
    "cuaca": "cerah",
    "durasi": 2.5,
@@ -198,11 +214,28 @@
    "aktor": [
     {
      "nama": "Galih",
+     "x": 0,
      "aksi": "diam",
      "emosi": "kaget",
-     "barang": "bunga",
+     "z": -2,
      "lihat": -1,
-     "x": 0
+     "barang": "bunga"
+    },
+    {
+     "nama": "Maya",
+     "x": -2.9,
+     "aksi": "diam",
+     "emosi": "kaget",
+     "z": 0,
+     "lihat": 1
+    },
+    {
+     "nama": "Dimas",
+     "x": 2.9,
+     "aksi": "diam",
+     "emosi": "kaget",
+     "z": 0,
+     "lihat": -1
     }
    ],
    "dialog": [
@@ -215,26 +248,41 @@
    ]
   },
   {
-   "lokasi": "kota",
+   "lokasi": "kelas",
    "waktu": "sore",
    "cuaca": "cerah",
    "durasi": 3.699,
    "kamera": {
-    "tipe": "depan",
-    "dorong": "keluar",
-    "fokus": "Galih",
-    "jarak": 6,
-    "fov": 32,
-    "tinggi": 1.7,
-    "sasaran": 1.3
+    "tipe": "dekat",
+    "dorong": "masuk",
+    "fokus": "Galih"
    },
    "aktor": [
     {
      "nama": "Galih",
+     "x": 0,
      "aksi": "jalan",
      "emosi": "netral",
-     "barang": "bunga",
-     "x": 0
+     "z": -2.2,
+     "barang": "bunga"
+    },
+    {
+     "nama": "Maya",
+     "x": -2,
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "z": 0,
+     "lihat": 1,
+     "kegiatan": "dengar"
+    },
+    {
+     "nama": "Dimas",
+     "x": 2,
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "z": 0,
+     "lihat": -1,
+     "kegiatan": "dengar"
     }
    ],
    "dialog": [

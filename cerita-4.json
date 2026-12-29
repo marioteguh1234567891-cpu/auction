@@ -69,7 +69,7 @@
  },
  "adegan": [
   {
-   "lokasi": "kota",
+   "lokasi": "kelas",
    "waktu": "sore",
    "cuaca": "cerah",
    "durasi": 4.188,
@@ -80,18 +80,30 @@
    },
    "aktor": [
     {
-     "nama": "Maya",
+     "nama": "Galih",
+     "x": 0,
      "aksi": "diam",
      "emosi": "kaget",
+     "z": -2.2,
+     "barang": "bunga"
+    },
+    {
+     "nama": "Maya",
+     "x": -2,
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "z": 0,
      "lihat": 1,
-     "x": -1.2
+     "kegiatan": "ngobrol"
     },
     {
      "nama": "Dimas",
-     "aksi": "diam",
+     "x": 2,
+     "aksi": "duduk",
      "emosi": "kaget",
+     "z": 0,
      "lihat": -1,
-     "x": 1.2
+     "kegiatan": "dengar"
     }
    ],
    "dialog": [
@@ -104,7 +116,7 @@
    ]
   },
   {
-   "lokasi": "kota",
+   "lokasi": "kelas",
    "waktu": "sore",
    "cuaca": "cerah",
    "durasi": 4.109,
@@ -115,18 +127,30 @@
    },
    "aktor": [
     {
-     "nama": "Maya",
+     "nama": "Galih",
+     "x": 0,
      "aksi": "diam",
      "emosi": "kaget",
+     "z": -2.2,
+     "barang": "bunga"
+    },
+    {
+     "nama": "Maya",
+     "x": -2,
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "z": 0,
      "lihat": 1,
-     "x": -1.2
+     "kegiatan": "dengar"
     },
     {
      "nama": "Dimas",
-     "aksi": "diam",
+     "x": 2,
+     "aksi": "duduk",
      "emosi": "senang",
+     "z": 0,
      "lihat": -1,
-     "x": 1.2
+     "kegiatan": "ngobrol"
     }
    ],
    "dialog": [
@@ -139,7 +163,7 @@
    ]
   },
   {
-   "lokasi": "kota",
+   "lokasi": "kelas",
    "waktu": "sore",
    "cuaca": "cerah",
    "durasi": 2.438,
@@ -151,23 +175,28 @@
    "aktor": [
     {
      "nama": "Nabila",
+     "x": 2,
      "aksi": "diam",
      "emosi": "senang",
-     "x": 0
+     "z": -2.2
     },
     {
      "nama": "Maya",
-     "aksi": "diam",
+     "x": -2,
+     "aksi": "duduk",
      "emosi": "kaget",
+     "z": 0,
      "lihat": 1,
-     "x": -2.2
+     "kegiatan": "dengar"
     },
     {
      "nama": "Dimas",
-     "aksi": "diam",
+     "x": 2,
+     "aksi": "duduk",
      "emosi": "kaget",
-     "lihat": -1,
-     "x": 2.2
+     "z": 0,
+     "lihat": 1,
+     "kegiatan": "dengar"
     }
    ],
    "dialog": [
@@ -180,7 +209,7 @@
    ]
   },
   {
-   "lokasi": "kota",
+   "lokasi": "kelas",
    "waktu": "sore",
    "cuaca": "cerah",
    "durasi": 4.371,
@@ -192,24 +221,29 @@
    "aktor": [
     {
      "nama": "Maya",
-     "aksi": "diam",
+     "x": -2,
+     "aksi": "duduk",
      "emosi": "kaget",
+     "z": 0,
      "lihat": 1,
-     "x": -1.6
+     "kegiatan": "ngobrol"
     },
     {
      "nama": "Nabila",
+     "x": 2,
      "aksi": "diam",
      "emosi": "senang",
-     "lihat": -1,
-     "x": 0.6
+     "z": -2.2,
+     "lihat": -1
     },
     {
      "nama": "Dimas",
-     "aksi": "diam",
+     "x": 2,
+     "aksi": "duduk",
      "emosi": "kaget",
+     "z": 0,
      "lihat": -1,
-     "x": 2.6
+     "kegiatan": "dengar"
     }
    ],
    "dialog": [
