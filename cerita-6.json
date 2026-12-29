@@ -69,128 +69,14 @@
  },
  "adegan": [
   {
-   "durasi": 4.4,
-   "lokasi": "kelas",
-   "waktu": "pagi",
-   "cuaca": "cerah",
-   "kamera": {
-    "tipe": "dekat",
-    "dorong": "masuk",
-    "fokus": "Galih"
-   },
-   "aktor": [
-    {
-     "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "ngobrol",
-     "emosi": "netral",
-     "lihat": -1
-    },
-    {
-     "nama": "Maya",
-     "x": -2.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    }
-   ],
-   "dialog": [
-    {
-     "mulai": 0.0,
-     "selesai": 4.0,
-     "teks": "Nanti istirahat... tolong, kamu jangan ke kantin.",
-     "nama": "Galih"
-    }
-   ]
-  },
-  {
-   "durasi": 5.329,
-   "lokasi": "kelas",
-   "waktu": "pagi",
-   "cuaca": "cerah",
-   "kamera": {
-    "tipe": "dekat",
-    "dorong": "masuk",
-    "fokus": "Galih"
-   },
-   "aktor": [
-    {
-     "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "ngobrol",
-     "emosi": "kaget",
-     "lihat": -1
-    },
-    {
-     "nama": "Maya",
-     "x": -2.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    }
-   ],
-   "dialog": [
-    {
-     "mulai": 0.0,
-     "selesai": 3.4,
-     "nama": "Narator",
-     "teks": "Kenapa Nabila tidak boleh ke kantin?"
-    },
-    {
-     "mulai": 3.4,
-     "selesai": 5.2,
-     "nama": "Narator",
-     "teks": "Dan untuk siapa sebenarnya bunga itu?"
-    }
-   ]
-  },
-  {
-   "durasi": 5.023,
+   "durasi": 3.5,
    "lokasi": "kelas",
    "waktu": "sore",
    "cuaca": "cerah",
    "kamera": {
     "tipe": "depan",
     "dorong": "masuk",
-    "fokus": "Maya",
+    "fokus": "Dimas",
     "jarak": 6,
     "fov": 32,
     "tinggi": 1.7,
@@ -203,7 +89,7 @@
      "z": 0.0,
      "aksi": "duduk",
      "kegiatan": "menulis",
-     "emosi": "netral"
+     "emosi": "senang"
     },
     {
      "nama": "Galih",
@@ -219,8 +105,7 @@
      "z": -2.2,
      "aksi": "duduk",
      "kegiatan": "ngobrol",
-     "emosi": "senang",
-     "lihat": 1
+     "emosi": "senang"
     },
     {
      "nama": "Dimas",
@@ -228,24 +113,186 @@
      "z": -2.2,
      "aksi": "duduk",
      "kegiatan": "dengar",
-     "emosi": "senang"
+     "emosi": "netral"
     }
    ],
    "dialog": [
     {
      "mulai": 0.2,
-     "selesai": 1.6,
-     "teks": "Part 2: Operasi Intai"
+     "selesai": 3.3,
+     "nama": "Narator",
+     "teks": "Tapi Dimas belum tahu... ternyata ada sesuatu yang jauh lebih mencurigakan."
+    }
+   ]
+  },
+  {
+   "durasi": 3.0,
+   "lokasi": "kelas",
+   "waktu": "sore",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "dekat",
+    "dorong": "masuk",
+    "fokus": "Nabila"
+   },
+   "aktor": [
+    {
+     "nama": "Nabila",
+     "x": -2.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "ngobrol",
+     "emosi": "senang"
     },
     {
-     "mulai": 1.7,
-     "selesai": 3.6,
-     "teks": "Maya dan Dimas membuntuti Galih sepulang sekolah..."
+     "nama": "Galih",
+     "x": 0.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "menulis",
+     "emosi": "netral"
     },
     {
-     "mulai": 3.7,
-     "selesai": 4.9,
-     "teks": "Bersambung..."
+     "nama": "Maya",
+     "x": -2.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "menulis",
+     "emosi": "netral"
+    },
+    {
+     "nama": "Dimas",
+     "x": 0.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "netral"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.3,
+     "selesai": 2.8,
+     "nama": "Nabila",
+     "teks": "Eh... jangan bilang siapa-siapa, ya."
+    }
+   ]
+  },
+  {
+   "durasi": 3.5,
+   "lokasi": "kelas",
+   "waktu": "sore",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "dekat",
+    "dorong": "masuk",
+    "fokus": "Dimas"
+   },
+   "aktor": [
+    {
+     "nama": "Nabila",
+     "x": -2.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "senang"
+    },
+    {
+     "nama": "Galih",
+     "x": 0.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "menulis",
+     "emosi": "netral"
+    },
+    {
+     "nama": "Maya",
+     "x": -2.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "menulis",
+     "emosi": "netral"
+    },
+    {
+     "nama": "Dimas",
+     "x": 0.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "kaget"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.2,
+     "selesai": 3.3,
+     "nama": "Narator",
+     "teks": "Dan ternyata... bukan cuma Galih yang menyimpan rahasia."
+    }
+   ]
+  },
+  {
+   "durasi": 5.022,
+   "lokasi": "studio",
+   "waktu": "siang",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "depan",
+    "dorong": "masuk",
+    "fokus": "semua",
+    "jarak": 7,
+    "fov": 38,
+    "tinggi": 2.0,
+    "sasaran": 1.4,
+    "tebar": 2.5
+   },
+   "aktor": [
+    {
+     "nama": "Nabila",
+     "x": -3,
+     "aksi": "diam",
+     "emosi": "senang"
+    },
+    {
+     "nama": "Galih",
+     "x": -1,
+     "aksi": "diam",
+     "emosi": "kaget",
+     "barang": "bunga"
+    },
+    {
+     "nama": "Maya",
+     "x": 1,
+     "aksi": "diam",
+     "emosi": "senang"
+    },
+    {
+     "nama": "Dimas",
+     "x": 3,
+     "aksi": "diam",
+     "emosi": "kaget"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.2,
+     "selesai": 1.2,
+     "teks": "OPERASI INTAI"
+    },
+    {
+     "mulai": 1.3,
+     "selesai": 2.1,
+     "teks": "PART 2"
+    },
+    {
+     "mulai": 2.2,
+     "selesai": 3.7,
+     "teks": "SEBENARNYA SIAPA YANG MENYEMBUNYIKAN RAHASIA?"
+    },
+    {
+     "mulai": 3.8,
+     "selesai": 4.95,
+     "teks": "TEMUKAN KELANJUTANNYA DI PROFIL"
     }
    ]
   }

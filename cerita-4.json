@@ -69,63 +69,6 @@
  },
  "adegan": [
   {
-   "durasi": 4.0,
-   "lokasi": "kelas",
-   "waktu": "pagi",
-   "cuaca": "cerah",
-   "kamera": {
-    "tipe": "depan",
-    "dorong": "masuk",
-    "fokus": "Dimas",
-    "jarak": 6,
-    "fov": 32,
-    "tinggi": 1.7,
-    "sasaran": 1.3
-   },
-   "aktor": [
-    {
-     "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "menulis",
-     "emosi": "netral"
-    },
-    {
-     "nama": "Maya",
-     "x": -2.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "senang"
-    },
-    {
-     "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "angkat_tangan",
-     "emosi": "senang"
-    }
-   ],
-   "dialog": [
-    {
-     "mulai": 0.0,
-     "selesai": 3.6,
-     "teks": "Dimas langsung mengangkat diri menjadi detektif kelas.",
-     "nama": "Narator"
-    }
-   ]
-  },
-  {
    "durasi": 5.12,
    "lokasi": "kelas",
    "waktu": "pagi",
@@ -237,6 +180,117 @@
      "selesai": 2.4,
      "teks": "Di depan kan... ada Nabila!",
      "nama": "Maya"
+    }
+   ]
+  },
+  {
+   "durasi": 3.36,
+   "lokasi": "kelas",
+   "waktu": "pagi",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "dekat",
+    "dorong": "masuk",
+    "fokus": "Nabila"
+   },
+   "aktor": [
+    {
+     "nama": "Nabila",
+     "x": -2.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "ngobrol",
+     "emosi": "kaget",
+     "lihat": 1
+    },
+    {
+     "nama": "Galih",
+     "x": 0.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "kaget"
+    },
+    {
+     "nama": "Maya",
+     "x": -2.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "menulis",
+     "emosi": "netral"
+    },
+    {
+     "nama": "Dimas",
+     "x": 0.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "menulis",
+     "emosi": "netral"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 2.96,
+     "teks": "Hah? Bunga itu... buat aku?",
+     "nama": "Nabila"
+    }
+   ]
+  },
+  {
+   "durasi": 2.594,
+   "lokasi": "kelas",
+   "waktu": "pagi",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "depan",
+    "dorong": "masuk",
+    "fokus": "Dimas",
+    "jarak": 6,
+    "fov": 32,
+    "tinggi": 1.7,
+    "sasaran": 1.3
+   },
+   "aktor": [
+    {
+     "nama": "Nabila",
+     "x": -2.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "senang"
+    },
+    {
+     "nama": "Galih",
+     "x": 0.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "kaget"
+    },
+    {
+     "nama": "Maya",
+     "x": -2.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "tawa"
+    },
+    {
+     "nama": "Dimas",
+     "x": 0.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "angkat_tangan",
+     "emosi": "tawa"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.0,
+     "selesai": 2.194,
+     "teks": "Cieeee, Galih!",
+     "nama": "Dimas"
     }
    ]
   }

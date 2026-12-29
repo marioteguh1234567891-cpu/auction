@@ -70,6 +70,69 @@
  "adegan": [
   {
    "durasi": 3.0,
+   "lokasi": "kelas",
+   "waktu": "pagi",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "depan",
+    "dorong": "masuk",
+    "fokus": "semua",
+    "jarak": 7,
+    "fov": 38,
+    "tinggi": 2.0,
+    "sasaran": 1.4,
+    "tebar": 2.5
+   },
+   "aktor": [
+    {
+     "nama": "Nabila",
+     "x": -2.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "senang"
+    },
+    {
+     "nama": "Galih",
+     "x": 0.0,
+     "z": 0.0,
+     "aksi": "duduk",
+     "kegiatan": "dengar",
+     "emosi": "kaget",
+     "barang": "bunga"
+    },
+    {
+     "nama": "Maya",
+     "x": -2.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "ngobrol",
+     "emosi": "kaget"
+    },
+    {
+     "nama": "Dimas",
+     "x": 0.0,
+     "z": -2.2,
+     "aksi": "duduk",
+     "kegiatan": "angkat_tangan",
+     "emosi": "tawa"
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.1,
+     "selesai": 1.4,
+     "teks": "CUMA GARA-GARA SATU BUNGA..."
+    },
+    {
+     "mulai": 1.5,
+     "selesai": 2.9,
+     "teks": "SATU KELAS LANGSUNG PENUH KESALAHPAHAMAN!"
+    }
+   ]
+  },
+  {
+   "durasi": 2.0,
    "lokasi": "kota",
    "waktu": "pagi",
    "cuaca": "cerah",
@@ -88,80 +151,18 @@
      "x": 0,
      "aksi": "jalan",
      "emosi": "senang",
-     "barang": "bunga",
-     "warna_barang": "#e8527a",
-     "gaya": "santai"
+     "barang": "bunga"
     }
    ],
    "dialog": [
     {
-     "mulai": 0.0,
-     "selesai": 2.9,
-     "nama": "Narator",
-     "teks": "Satu bunga... satu kelas heboh."
-    }
-   ]
-  },
-  {
-   "durasi": 3.0,
-   "lokasi": "kelas",
-   "waktu": "pagi",
-   "cuaca": "cerah",
-   "kamera": {
-    "tipe": "depan",
-    "dorong": "masuk",
-    "fokus": "semua",
-    "jarak": 6,
-    "fov": 32,
-    "tinggi": 1.7,
-    "sasaran": 1.3
-   },
-   "aktor": [
-    {
-     "nama": "Nabila",
-     "x": -2.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "senang"
-    },
-    {
-     "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "kaget"
-    },
-    {
-     "nama": "Maya",
-     "x": -2.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "ngobrol",
-     "emosi": "kaget",
-     "lihat": 1
-    },
-    {
-     "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
-     "aksi": "duduk",
-     "kegiatan": "dengar",
-     "emosi": "tawa"
-    }
-   ],
-   "dialog": [
-    {
-     "mulai": 0.0,
-     "selesai": 1.4,
-     "nama": "Narator",
+     "mulai": 0.1,
+     "selesai": 1.0,
      "teks": "BUNGA UNTUK SIAPA?"
     },
     {
-     "mulai": 1.5,
-     "selesai": 2.9,
-     "nama": "Narator",
+     "mulai": 1.1,
+     "selesai": 1.95,
      "teks": "Episode 1: Bunga di Laci"
     }
    ]
