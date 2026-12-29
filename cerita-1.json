@@ -69,7 +69,119 @@
  },
  "adegan": [
   {
-   "durasi": 3.0,
+   "durasi": 1.0,
+   "lokasi": "kelas",
+   "waktu": "pagi",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "dekat",
+    "dorong": "masuk",
+    "fokus": "Galih"
+   },
+   "aktor": [
+    {
+     "nama": "Galih",
+     "x": 0,
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "z": 0,
+     "kegiatan": "dengar",
+     "barang": "bunga"
+    },
+    {
+     "nama": "Nabila",
+     "x": -2.0,
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "z": 0,
+     "kegiatan": "dengar",
+     "lihat": 1
+    },
+    {
+     "nama": "Maya",
+     "x": -2.0,
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "z": -2.2,
+     "kegiatan": "ngobrol",
+     "lihat": 1
+    },
+    {
+     "nama": "Dimas",
+     "x": 0,
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "z": -2.2,
+     "kegiatan": "dengar",
+     "lihat": -1
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.05,
+     "selesai": 0.95,
+     "teks": "CUMA GARA-GARA SATU BUNGA..."
+    }
+   ]
+  },
+  {
+   "durasi": 1.0,
+   "lokasi": "kelas",
+   "waktu": "pagi",
+   "cuaca": "cerah",
+   "kamera": {
+    "tipe": "dekat",
+    "dorong": "masuk",
+    "fokus": "Maya"
+   },
+   "aktor": [
+    {
+     "nama": "Maya",
+     "x": -2.0,
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "z": -2.2,
+     "kegiatan": "ngobrol",
+     "lihat": 1
+    },
+    {
+     "nama": "Dimas",
+     "x": 0,
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "z": -2.2,
+     "kegiatan": "dengar",
+     "lihat": -1
+    },
+    {
+     "nama": "Galih",
+     "x": 0,
+     "aksi": "duduk",
+     "emosi": "kaget",
+     "z": 0,
+     "kegiatan": "dengar",
+     "barang": "bunga"
+    },
+    {
+     "nama": "Nabila",
+     "x": -2.0,
+     "aksi": "duduk",
+     "emosi": "senang",
+     "z": 0,
+     "kegiatan": "dengar",
+     "lihat": 1
+    }
+   ],
+   "dialog": [
+    {
+     "mulai": 0.05,
+     "selesai": 0.95,
+     "teks": "CUMA GARA-GARA SATU BUNGA..."
+    }
+   ]
+  },
+  {
+   "durasi": 1.0,
    "lokasi": "kelas",
    "waktu": "pagi",
    "cuaca": "cerah",
@@ -77,56 +189,53 @@
     "tipe": "depan",
     "dorong": "masuk",
     "fokus": "semua",
-    "jarak": 7,
-    "fov": 38,
-    "tinggi": 2.0,
-    "sasaran": 1.4,
+    "jarak": 6,
+    "fov": 34,
+    "tinggi": 1.8,
+    "sasaran": 1.3,
     "tebar": 2.5
    },
    "aktor": [
     {
      "nama": "Nabila",
      "x": -2.0,
-     "z": 0.0,
      "aksi": "duduk",
+     "emosi": "senang",
+     "z": 0,
      "kegiatan": "dengar",
-     "emosi": "senang"
+     "lihat": 1
     },
     {
      "nama": "Galih",
-     "x": 0.0,
-     "z": 0.0,
+     "x": 0,
      "aksi": "duduk",
-     "kegiatan": "dengar",
      "emosi": "kaget",
+     "z": 0,
+     "kegiatan": "dengar",
      "barang": "bunga"
     },
     {
      "nama": "Maya",
      "x": -2.0,
-     "z": -2.2,
      "aksi": "duduk",
+     "emosi": "tawa",
+     "z": -2.2,
      "kegiatan": "ngobrol",
-     "emosi": "kaget"
+     "lihat": 1
     },
     {
      "nama": "Dimas",
-     "x": 0.0,
-     "z": -2.2,
+     "x": 0,
      "aksi": "duduk",
-     "kegiatan": "angkat_tangan",
-     "emosi": "tawa"
+     "emosi": "tawa",
+     "z": -2.2,
+     "kegiatan": "angkat_tangan"
     }
    ],
    "dialog": [
     {
-     "mulai": 0.1,
-     "selesai": 1.4,
-     "teks": "CUMA GARA-GARA SATU BUNGA..."
-    },
-    {
-     "mulai": 1.5,
-     "selesai": 2.9,
+     "mulai": 0.05,
+     "selesai": 0.95,
      "teks": "SATU KELAS LANGSUNG PENUH KESALAHPAHAMAN!"
     }
    ]
